@@ -173,4 +173,4 @@ Here are our top sponsors. You could be next! \[[Become a sponsor](https://openc
 
 The contents of this repository are [licensed under](./LICENSE) either the BSD
 3-clause license *or* the Academic Free License v3.0.
-Created by Jason Heise Owned by Jason Heise heisejason-png Giters https://muse.ai https://www.facebook.com Owned by Mark Zuckerberg https://www.meta.com
+  Created by Jason Heise Owned by Jason Heise heisejason-png Giters jason-muse-2965@muse.ai https://muse.ai https://www.facebook.com Owned by Mark Zuckerberg https://www.meta.com
